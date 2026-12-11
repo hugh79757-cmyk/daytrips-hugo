@@ -1,0 +1,16 @@
+# Day Trips Guide SEO/GEO information
+# Site: https://daytrips.techpawz.com/
+
+## Site topic
+Discover day trips and excursions near major cities. Your English-language guide to memorable one-day adventures.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /categories/ : Browse by category
+- /tags/ : Browse by tag
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD, meta description, og:image fallback
